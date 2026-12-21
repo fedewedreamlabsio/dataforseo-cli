@@ -1,0 +1,44 @@
+{
+  "name": "@wedreamlabs/seo-cli",
+  "version": "0.1.0",
+  "description": "Query DataForSEO from the terminal with tables, JSON and per-request costs.",
+  "type": "module",
+  "bin": {
+    "seo": "bin/seo.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "tsc --watch",
+    "start": "node bin/seo.js",
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build",
+    "check": "tsc --noEmit",
+    "test": "npm run build && node --test",
+    "demo": "node --import ./examples/fixture.mjs bin/seo.js serp \"robot arm\" --cost"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fedewedreamlabsio/dataforseo-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fedewedreamlabsio/dataforseo-cli/issues"
+  },
+  "homepage": "https://github.com/fedewedreamlabsio/dataforseo-cli#readme"
+}
